@@ -4,7 +4,7 @@
   "fecha": "2026-12-03",
   "estado": "sorteado",
   "plazo_min": 5,
-  "actualizado": "2026-12-03T19:42:38-0300"
+  "actualizado": "2026-12-03T19:43:06-0300"
  },
  "anotados": 47,
  "ganadores": [
@@ -46,7 +46,7 @@
   {
    "puesto": 8,
    "nombre": "Selene Giordano",
-   "estado": "pendiente"
+   "estado": "confirmado"
   },
   {
    "puesto": 9,
