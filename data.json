@@ -4,7 +4,7 @@
   "fecha": "2026-12-03",
   "estado": "sorteado",
   "plazo_min": 5,
-  "actualizado": "2026-12-03T19:40:54-0300"
+  "actualizado": "2026-12-03T19:42:19-0300"
  },
  "anotados": 47,
  "ganadores": [
@@ -16,7 +16,7 @@
   {
    "puesto": 2,
    "nombre": "Ramiro Muñoz",
-   "estado": "pendiente"
+   "estado": "confirmado"
   },
   {
    "puesto": 3,
@@ -26,7 +26,7 @@
   {
    "puesto": 4,
    "nombre": "Vicente Monzó",
-   "estado": "pendiente"
+   "estado": "confirmado"
   },
   {
    "puesto": 5,
