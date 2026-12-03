@@ -4,7 +4,7 @@
   "fecha": "2026-12-03",
   "estado": "sorteado",
   "plazo_min": 5,
-  "actualizado": "2026-12-03T19:43:06-0300"
+  "actualizado": "2026-12-03T19:47:05-0300"
  },
  "anotados": 47,
  "ganadores": [
@@ -36,12 +36,12 @@
   {
    "puesto": 6,
    "nombre": "Stefania Apud",
-   "estado": "pendiente"
+   "estado": "vencido"
   },
   {
    "puesto": 7,
    "nombre": "David Lazarte",
-   "estado": "pendiente"
+   "estado": "vencido"
   },
   {
    "puesto": 8,
@@ -56,7 +56,7 @@
   {
    "puesto": 10,
    "nombre": "Facundo Lestelle",
-   "estado": "pendiente"
+   "estado": "vencido"
   }
  ]
 }
