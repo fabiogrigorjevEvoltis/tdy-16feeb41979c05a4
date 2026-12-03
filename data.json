@@ -2,10 +2,61 @@
  "meta": {
   "ejemplo": false,
   "fecha": "2026-12-03",
-  "estado": "inscripcion",
+  "estado": "sorteado",
   "plazo_min": 5,
-  "actualizado": "2026-12-03T19:35:51-0300"
+  "actualizado": "2026-12-03T19:40:54-0300"
  },
  "anotados": 47,
- "ganadores": []
+ "ganadores": [
+  {
+   "puesto": 1,
+   "nombre": "Roiber Avendaño",
+   "estado": "pendiente"
+  },
+  {
+   "puesto": 2,
+   "nombre": "Ramiro Muñoz",
+   "estado": "pendiente"
+  },
+  {
+   "puesto": 3,
+   "nombre": "Daniel Lopez",
+   "estado": "pendiente"
+  },
+  {
+   "puesto": 4,
+   "nombre": "Vicente Monzó",
+   "estado": "pendiente"
+  },
+  {
+   "puesto": 5,
+   "nombre": "Cala Galindez",
+   "estado": "pendiente"
+  },
+  {
+   "puesto": 6,
+   "nombre": "Stefania Apud",
+   "estado": "pendiente"
+  },
+  {
+   "puesto": 7,
+   "nombre": "David Lazarte",
+   "estado": "pendiente"
+  },
+  {
+   "puesto": 8,
+   "nombre": "Selene Giordano",
+   "estado": "pendiente"
+  },
+  {
+   "puesto": 9,
+   "nombre": "Veronica Pacheco",
+   "estado": "pendiente"
+  },
+  {
+   "puesto": 10,
+   "nombre": "Facundo Lestelle",
+   "estado": "pendiente"
+  }
+ ]
 }
