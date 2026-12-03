@@ -29,7 +29,7 @@ b{font-weight:700}
 #ejemplo.on{display:block}
 
 /* Hero */
-.hero{position:relative;padding:30px 72px 0;height:480px}
+.hero{position:relative;padding:24px 72px 0;height:520px}
 .rings{position:absolute;right:-170px;top:-60px;width:620px;height:620px;opacity:.16;filter:brightness(0) invert(1);animation:spin 70s linear infinite;pointer-events:none}
 .dst{position:absolute;background:url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB3aWR0aD0iMTQwIiBoZWlnaHQ9IjE0MCIgdmlld0JveD0iMTE0MC4wMCAzMi40MyAxNDAuMDAgMTQwLjAwIiBmaWxsPSJub25lIj48ZyBjbGlwLXBhdGg9InVybCgjY2xpcDJfMzY5N180NykiPgo8cGF0aCBkPSJNMTI3OCAxMDAuNjNDMTI3OCAxMDAuNjMgMTIxNi41NiAxMDMuMTI4IDEyMTAgMzQuNDI1M0MxMjEwIDM0LjQyNTMgMTIxMCA5OS42OTI4IDExNDIgMTAwLjcwOEMxMTQyIDEwMC43MDggMTIwNyAxMDMuNjc0IDEyMTAgMTcwLjQyNUMxMjEwIDE3MC40MjUgMTIwNS45NyAxMTEuMDkxIDEyNzggMTAwLjYzWiIgZmlsbD0iIzUzNTFGQiI+PC9wYXRoPgo8L2c+CjxkZWZzPjxjbGlwUGF0aCBpZD0iY2xpcDJfMzY5N180NyI+CjxyZWN0IHdpZHRoPSIxMzYiIGhlaWdodD0iMTM2IiBmaWxsPSJ3aGl0ZSIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTE0MiAzNC40MjUzKSI+PC9yZWN0Pgo8L2NsaXBQYXRoPgo8L2RlZnM+PC9zdmc+') center/contain no-repeat;filter:brightness(0) invert(1);animation:twinkle 4s ease-in-out infinite;pointer-events:none}
 .d1{right:120px;top:40px;width:120px;height:120px}
@@ -40,11 +40,13 @@ b{font-weight:700}
 .h1a{font-size:100px;font-weight:300;line-height:1;margin-top:32px;letter-spacing:-.01em}
 .h1b{font-size:150px;font-weight:700;line-height:.95;letter-spacing:-.03em;margin-top:6px}
 .h1b span{display:inline-block;animation:rise 1.2s cubic-bezier(.2,.8,.2,1) both}
-.hsub{font-size:40px;font-weight:300;margin-top:24px;line-height:1.2}
+.hsub{font-size:36px;font-weight:300;margin-top:18px;line-height:1.2}
 .hsub b{font-weight:700}
+.lugar{font-size:30px;font-weight:300;margin-top:10px;line-height:1.25}
+.lugar b{font-weight:700}
 
 /* Banda: premios + anotados */
-.banda{display:flex;gap:28px;padding:0 72px;height:200px;margin-bottom:34px}
+.banda{display:flex;gap:28px;padding:0 72px;height:190px;margin-bottom:20px}
 .box{flex:1;border-radius:var(--radius-lg);padding:28px 36px;display:flex;align-items:center;gap:24px;position:relative;overflow:hidden}
 .box.premios{background:var(--violeta)}
 .box.anot{background:var(--indigo)}
@@ -120,6 +122,7 @@ b{font-weight:700}
     <div class="h1a">Sorteo del</div>
     <div class="h1b"><span>After Office</span></div>
     <div class="hsub">Para ganar, <b>tenés que estar presente.</b></div>
+    <div class="lugar">Sorteo en la Terraza del P9 durante el Brindis</div>
   </section>
 
   <section class="banda">
@@ -184,7 +187,7 @@ function render(d){
   $('vista-reglas').classList.toggle('on',!hay); $('vista-ganadores').classList.toggle('on',hay);
   if(hay){
     $('ft').innerHTML='¿Saliste sorteado?<b>Respondé ESTOY</b>';
-    $('fn').innerHTML=meta.plazo_min?('Tenés <b>'+esc(meta.plazo_min)+' minutos</b> para confirmar por WhatsApp. El premio no se reasigna.'):'Confirmá por WhatsApp. El premio no se reasigna.';
+    $('fn').innerHTML='Tenés <b>'+esc(meta.plazo_min||5)+' minutos</b> para confirmar por WhatsApp. El premio no se reasigna.';
     g=g.slice().sort(function(a,b){return a.puesto-b.puesto;}).slice(0,10);
     var ul=$('glist'), html='';
     g.forEach(function(w){
